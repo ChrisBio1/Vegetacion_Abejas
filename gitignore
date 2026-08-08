@@ -1,0 +1,39 @@
+# ------------------------------------------------------------------------------
+# Datos
+# Los insumos originales y el .rds derivado no se versionan: pesan cerca de
+# 19 MB, son binarios y cambian por completo en cada regeneración, de modo que
+# el historial de git crecería sin aportar nada legible. Quien clone el
+# repositorio coloca los cuatro insumos en datos_crudos/ y ejecuta
+# 01_preparar_datos.R para reconstruir datos/app_data.rds.
+# ------------------------------------------------------------------------------
+datos_crudos/*
+!datos_crudos/LEEME.txt
+datos/*
+!datos/LEEME.txt
+
+# ------------------------------------------------------------------------------
+# R y RStudio
+# ------------------------------------------------------------------------------
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rcheck/
+.httr-oauth
+
+# ------------------------------------------------------------------------------
+# Despliegue
+# El directorio rsconnect/ guarda el registro de despliegues de esta máquina.
+# No contiene credenciales, pero es local y no aporta al repositorio.
+# ------------------------------------------------------------------------------
+rsconnect/
+renv/library/
+renv/staging/
+
+# ------------------------------------------------------------------------------
+# Sistema operativo
+# ------------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
